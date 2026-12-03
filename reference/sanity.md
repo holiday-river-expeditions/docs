@@ -229,6 +229,7 @@ Sanity Studio is embedded in the Next.js app at `/studio` via a catch-all route 
 
 - `structureTool` — document list and editor
 - `visionTool` — GROQ query playground (useful for testing queries)
+- `muxInput` (`sanity-plugin-mux-input`) — video uploads to Mux, used by the homepage hero video, plus a **Videos** tool in the top bar. Basic quality, 1080p cap, per-upload options hidden, token entry limited to administrators. It needs a Mux access token (Mux dashboard, read and write on Video, read on Data), entered once on the plugin's setup screen and stored as the private `secrets.mux` document. See [[architecture]] for playback.
 
 **Access:** Log in with standard Sanity credentials. Project owner has full access. Other team members need to be invited at sanity.io/manage → Members.
 

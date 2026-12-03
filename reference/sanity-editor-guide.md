@@ -107,6 +107,17 @@ This has one big consequence: **upload the biggest, best original you have, and 
 - **Write Alt Text** wherever the field appears: one sentence describing the scene, like "Rafts on a beach below red canyon walls." Screen readers speak it and Google reads it.
 - **Captions** on trip photos are optional and currently not shown on the site.
 
+## Hero video
+
+The homepage hero can play a muted video loop over the hero photo. Upload it on the Homepage, in the Hero tab, under **Hero Background Video**.
+
+- Upload the full-quality file you get from the video editor. Don't compress it first. Like photos, the video goes to a service (Mux) that makes the small web versions, and each visitor gets a size that fits their screen and connection.
+- Mux takes a few minutes to process a new upload. The site keeps showing the old video until the new one is ready, then switches within about a minute.
+- The hero photo still matters. It shows first while the video loads, and it is all that visitors who prefer less motion or are saving data will see.
+- The hero crops very wide on desktop and to a narrow strip down the middle on phones, and the headline sits across the center. Wide, calm shots work best behind it.
+- To remove the video, clear the field and publish. The site goes back to the built-in loop.
+- Every uploaded video also shows in the **Videos** tab at the top of the Studio.
+
 ## Related
 
 - [[photo-upload-checklist]] — which photos still need replacing, and where the current ones came from
