@@ -113,6 +113,7 @@ The homepage hero can play a muted video loop over the hero photo. Upload it on 
 
 - Upload the full-quality file you get from the video editor. Don't compress it first. Like photos, the video goes to a service (Mux) that makes the small web versions, and each visitor gets a size that fits their screen and connection.
 - Mux takes a few minutes to process a new upload. The site keeps showing the old video until the new one is ready, then switches within about a minute.
+- Keep the Homepage open until the video preview shows in the field. The Studio is what tells the site the video is ready, and it only checks while the Homepage is open. If you close it early, nothing breaks. The site keeps the old video until someone opens the Homepage again.
 - The hero photo still matters. It shows first while the video loads, and it is all that visitors who prefer less motion or are saving data will see.
 - The hero crops very wide on desktop and to a narrow strip down the middle on phones, and the headline sits across the center. Wide, calm shots work best behind it.
 - To remove the video, clear the field and publish. The site goes back to the built-in loop.
