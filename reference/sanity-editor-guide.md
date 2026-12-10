@@ -24,7 +24,7 @@ The Studio sidebar is grouped. **Trips** sits at the top on its own. **Pages & P
 | Type | What it controls |
 | --- | --- |
 | **Homepage** | The homepage, organized in tabs: Hero, Featured Trips, Rafting Since 1966, Map, Learn & Get Inspired. Drag to reorder featured trips. The **Map** tab lists the Sections that appear as pins on the homepage map; order does not matter, and a new Section only shows once Darius has added its coordinates. |
-| **Site Settings** | Phone, email, address, review links, social links, and the What's Included list that every trip page shows. |
+| **Site Settings** | Phone, email, address, review links, social links, the What's Included list that every trip page shows, and the Blog Banner Image. |
 | **Trip Finder** | The "Find Your Trip" wizard: its questions, answer buttons, photos, and how much each question counts. See [[trip-finder]]. |
 | **Trip** | The big one. Each Trip document is one trip page at `/trips/...`. Details below. |
 | **Section** (under Taxonomy) | One per stretch of river or country — Westwater, Cataract, White Rim. **Section Name** is the stretch; **River Name** is the actual river ("Colorado River") and is what trip cards show. Powers the section pages at `/rivers/...`. **Map Photo Points** pins photos to places along the stretch (a rapid, a camp, a side canyon): click the little map in the Location field to drop the pin, add the photo and a caption, and every trip on that section shows it on its trip-page map. |
@@ -33,7 +33,7 @@ The Studio sidebar is grouped. **Trips** sits at the top on its own. **Pages & P
 | **Trip Info Section** (under Pages & Posts) | Shared panels that appear near the bottom of every trip page — Packing List, Getting Here, Before You Go. Write it once here and it updates on every trip that uses it. |
 | **FAQ** | Question-and-answer entries with a category and a sort order. Trips reference these on their pages. |
 | **Page** | Freeform pages like About and Trip Insurance, built from Hero and Content blocks. |
-| **Blog Post** | Blog entries with a title, category, main image, and body. A picture in the body has an Alt Text field and a Caption field. The caption shows under the picture. |
+| **Blog Post** | Blog entries with a title, category, main image, and body. A picture in the body has an Alt Text field and a Caption field. The caption shows under the picture. A Main Image 1440 pixels wide or more fills the banner at the top of the post. A smaller one shows at its own size above the text, and the banner uses the Blog Banner Image from Site Settings. |
 | **Contact Submission** and **Newsletter Subscriber** | Read-only inboxes. When someone uses the contact or newsletter form on the site, the entry lands here for you to read. You cannot edit these. |
 
 ### The Trip document
