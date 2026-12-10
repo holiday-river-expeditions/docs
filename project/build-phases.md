@@ -57,7 +57,7 @@
 ## Phase 4: Blog & Content
 
 - [x] Sanity blog content model + studio customization — _`post` schema done (2026-08-10)._
-- [x] Blog listing page with pagination/filtering — _Index done (2026-08-10), 4 starter posts seeded; pagination/filtering deferred until Holiday decides migration scope._
+- [x] Blog listing page with pagination/filtering — _Index done (2026-08-10), 4 starter posts seeded; pagination/filtering deferred until Holiday decides migration scope. 62 old-site posts imported 2026-12-09, so the index now lists 66 posts on one page._
 - [x] Blog post pages with rich content rendering — _Done (2026-08-10)._
 - [ ] Stories/history content section
 - [ ] Gallery page with lightbox and filtering
@@ -114,7 +114,7 @@ The remaining Aug 20 and Sep 3 feedback, on branch `feature/remaining-feedback` 
 - No tests on any `/api/*` route handler or `cart-cookie.ts` — the booking path is the least-covered code
 - `/rivers` index does not exist (only `/rivers/[slug]`); `/store` and `/trip-dates` are reserved slugs that 404
 - ~~~12 bookable Arctic products still have no Sanity trip page~~ Resolved 2026-10-11: every Arctic trip type with 2027 departures is linked to a trip page. White Rim, San Rafael Swell, Labyrinth Canyon and the two combos got new pages, and the 8 and 12 day fall hiking trips and Westwater/Ruby 4 day became length options on Cataract and Westwater ([[arctic-api]])
-- 167 legacy blog posts remain unmigrated pending the migration-scope decision ([[open-decisions]])
+- 62 of the old site's 168 published posts were moved into Sanity on 2026-12-09 ([[redirect-map]]). The rest retire, apart from five Holiday is still deciding (HRE-24)
 
 ## Related
 

@@ -256,3 +256,13 @@ Probed `/api/rest/triptype` across all 70 records (37 current + non-deleted).
   San Juan Full/Lower/Upper (50–52), San Rafael Swell (53), White Rim Trail
   3/4 Day (57, 58), the two bike combos (39, 54), Cataract 8 day (63),
   Cataract & Labyrinth 12 day (62), Lodore 5 Day (65).
+
+## Keywords (verified live, 2026-11-19)
+
+Holiday tags each departure with keywords in Arctic. Lauren pointed them out in the Nov 19 sync, with a sheet of what each one means (`Keywords -2026-27.xlsx`).
+
+- **The API returns them.** Every `trip` record has a `keywords` array, such as `["Dinosaur", "MT", "Special", "YM"]`. It isn't in Arctic's PHP models, but it comes back by default. 278 of 280 upcoming departures had keywords on 2026-11-19.
+- **What they mark.** Some are places (`Westwater`, `Dinosaur`, `CT`, `LD`), some are trip kinds (`Bike`, `Daily`, `Combo`), and some are operational (`Charter`, `Double`, `4th`, `Female Guides`, `Media`, `SL`). The specialty ones are `Special` (any specialty trip), `MT` music, `SG` stargazing, `NT` naturalist, `PT` painting, `Flow`, `SUP`, `WT` women's, `AT` affinity, `BIPOC`, `LGBTQ` and `Youth`.
+- **`Youth` is not the public Youth & Family family.** In 2027 every `Youth` departure is a private school or camp group, and none is bookable online.
+- **The site uses them for specialty dates** (see [[architecture]]). `departureSchema` reads `keywords` leniently, so an odd shape counts as no keywords instead of dropping the departure.
+- **Tagging gaps on 2026-11-19.** Two music trips had `Special` but no `MT`, the two women's trips were tagged differently, and six `Special` trips had no family keyword. Holiday was asked to fix them in Arctic.

@@ -247,7 +247,6 @@ Posts whose subject has a clear home on the new site. Everything else falls thro
 | `/hiking-guide-gates-of-lodore/` | `/trips/gates-of-lodore` | section | ready | |
 | `/photo-journal-colorado-river-through-westwater-canyon/` | `/trips/westwater-canyon` | section | ready | |
 | `/insiders-guide-to-floating-the-san-juan-river-in-utah/` | `/trips/san-juan-river` | section | ready | |
-| `/understanding-san-juan-river-water-levels/` | `/rivers/san-juan` | section | ready | |
 | `/who-wants-to-play-in-the-doll-house/` | `/rivers/maze` | section | ready | The Doll House is in the Maze district. |
 | `/insiders-guide-to-rafting-the-colorado-river-through-cataract-canyon/` | `/trips/cataract-canyon` | section | ready | Live but not in the sitemap (noindexed). Old SEO plan consolidation. |
 | `/insiders-guide-to-floating-on-the-green-river-through-labyrinth-canyon/` | `/trips/labyrinth-canyon` | section | ready | Live but not in the sitemap. |
@@ -264,7 +263,6 @@ Posts whose subject has a clear home on the new site. Everything else falls thro
 | `/top-10-whitewater-rapids-in-utah/` | `/rafting` | section | decision | Old SEO plan calls this a high-priority post. Migrate 1:1. |
 | `/kayak-adventure-holiday-river-expeditions-kayaking-workshop/` | `/specialty` | section | decision | Tied to the kayak workshop question above. |
 | `/how-to-plan-a-charter-trip/` | `/contact` | section | decision | |
-| `/bachelor-bachelorette-bachelorx-trips-on-the-river/` | `/contact` | section | decision | Charter inquiry. |
 | `/how-to-become-a-river-guide/` | `/welcome` | fallback | decision | Follows the employment page decision. |
 | `/wilderness-medical-trainings-offered-at-holiday/` | `/welcome` | fallback | decision | Follows the WFA page decision. |
 | `/senior-citizen-river-rafting/` | `/trip-finder` | section | decision | |
@@ -276,9 +274,78 @@ Posts whose subject has a clear home on the new site. Everything else falls thro
 | `/bluff-and-blanding-utah-things-to-do-and-places-to-explore/` | `/trips/san-juan-river` | section | decision | Same. |
 | `/things-to-eat-drink-and-do-in-moab-utah/` | `/trips/westwater-canyon` | section | decision | Same. |
 
+## Blog posts: moved to the new blog
+
+The 62 posts marked Move in the sheet Justin agreed on 2026-12-07 (HRE-24). Each was copied into Sanity on 2026-12-09 by `website/scripts/import-blog-posts.mjs` and keeps its old slug under `/blog/`. Two of them had rows in the table above until then: `/understanding-san-juan-river-water-levels/` pointed at `/rivers/san-juan`, and `/bachelor-bachelorette-bachelorx-trips-on-the-river/` pointed at `/contact` as a `decision` row.
+
+| Old path | New target | Kind | Status | Note |
+|---|---|---|---|---|
+| `/wild-woman-whitewater-story-georgie-white/` | `/blog/wild-woman-whitewater-story-georgie-white` | 1:1 | ready | |
+| `/seven-river-songs/` | `/blog/seven-river-songs` | 1:1 | ready | |
+| `/the-role-of-bears-in-the-ecosystem/` | `/blog/the-role-of-bears-in-the-ecosystem` | 1:1 | ready | |
+| `/trees-desert-pinyon-vs-juniper/` | `/blog/trees-desert-pinyon-vs-juniper` | 1:1 | ready | |
+| `/some-of-our-favorite-river-quotes/` | `/blog/some-of-our-favorite-river-quotes` | 1:1 | ready | |
+| `/susan-munroes-book-recommendations-the-weekly-worm/` | `/blog/susan-munroes-book-recommendations-the-weekly-worm` | 1:1 | ready | |
+| `/costumes-on-the-river/` | `/blog/costumes-on-the-river` | 1:1 | ready | |
+| `/social-trails-how-they-form-and-why-they-are-harmful/` | `/blog/social-trails-how-they-form-and-why-they-are-harmful` | 1:1 | ready | |
+| `/a-little-natural-history-bighorn-sheep/` | `/blog/a-little-natural-history-bighorn-sheep` | 1:1 | ready | |
+| `/pat-lynch-the-hermit-of-echo-park-and-the-yampa-river/` | `/blog/pat-lynch-the-hermit-of-echo-park-and-the-yampa-river` | 1:1 | ready | |
+| `/foot-rot-avoid-it-at-all-costs/` | `/blog/foot-rot-avoid-it-at-all-costs` | 1:1 | ready | |
+| `/unwritten-histories-remarkable-life-josie-bassett/` | `/blog/unwritten-histories-remarkable-life-josie-bassett` | 1:1 | ready | |
+| `/buzz-holmstrom-thing/` | `/blog/buzz-holmstrom-thing` | 1:1 | ready | |
+| `/the-story-behind-john-wesley-powells-boat-names/` | `/blog/the-story-behind-john-wesley-powells-boat-names` | 1:1 | ready | |
+| `/my-trip-down-the-zambezi-river/` | `/blog/my-trip-down-the-zambezi-river` | 1:1 | ready | |
+| `/eddied-out-going-against-the-flow/` | `/blog/eddied-out-going-against-the-flow` | 1:1 | ready | |
+| `/what-do-river-guides-put-in-their-ammo-can/` | `/blog/what-do-river-guides-put-in-their-ammo-can` | 1:1 | ready | |
+| `/colorado-river-ghost-stories/` | `/blog/colorado-river-ghost-stories` | 1:1 | ready | |
+| `/idaho-river-rafting-the-confluence-of-two-of-idahos-greatest-rivers/` | `/blog/idaho-river-rafting-the-confluence-of-two-of-idahos-greatest-rivers` | 1:1 | ready | |
+| `/connecting-rivers-and-mountains/` | `/blog/connecting-rivers-and-mountains` | 1:1 | ready | |
+| `/top-10-health-benefits-of-white-water-rafting/` | `/blog/top-10-health-benefits-of-white-water-rafting` | 1:1 | ready | |
+| `/getting-to-know-the-flaming-gorge-dam/` | `/blog/getting-to-know-the-flaming-gorge-dam` | 1:1 | ready | |
+| `/colorful-river-characters-salmon-rivers-polly-bemis/` | `/blog/colorful-river-characters-salmon-rivers-polly-bemis` | 1:1 | ready | |
+| `/colorado-river-songs/` | `/blog/colorado-river-songs` | 1:1 | ready | |
+| `/collected-river-poems-by-gregory-hobbs/` | `/blog/collected-river-poems-by-gregory-hobbs` | 1:1 | ready | |
+| `/why-a-sarong-is-so-right-for-river-travel/` | `/blog/why-a-sarong-is-so-right-for-river-travel` | 1:1 | ready | |
+| `/flood-cycle-trees/` | `/blog/flood-cycle-trees` | 1:1 | ready | |
+| `/critters-on-the-river/` | `/blog/critters-on-the-river` | 1:1 | ready | |
+| `/william-ashley-pioneer-dinosaur-river-runner/` | `/blog/william-ashley-pioneer-dinosaur-river-runner` | 1:1 | ready | |
+| `/all-about-the-bano-or-how-do-you-go-to-the-bathroom-on-a-river-trip/` | `/blog/all-about-the-bano-or-how-do-you-go-to-the-bathroom-on-a-river-trip` | 1:1 | ready | |
+| `/river-trip-packing-checklist-for-painters-artists/` | `/blog/river-trip-packing-checklist-for-painters-artists` | 1:1 | ready | |
+| `/last-mountain-man/` | `/blog/last-mountain-man` | 1:1 | ready | |
+| `/colorado-river-agriculture/` | `/blog/colorado-river-agriculture` | 1:1 | ready | |
+| `/top-10-adventure-influencers-to-follow-on-instagram/` | `/blog/top-10-adventure-influencers-to-follow-on-instagram` | 1:1 | ready | |
+| `/pockets-life-living-legacy-desert-potholes/` | `/blog/pockets-life-living-legacy-desert-potholes` | 1:1 | ready | |
+| `/river-rafting-solo/` | `/blog/river-rafting-solo` | 1:1 | ready | |
+| `/guide-tales-kim-crumbo-humble-legend/` | `/blog/guide-tales-kim-crumbo-humble-legend` | 1:1 | ready | |
+| `/idaho-river-rafting-the-story-behind-lantz-bar-in-the-salmon-river-canyon/` | `/blog/idaho-river-rafting-the-story-behind-lantz-bar-in-the-salmon-river-canyon` | 1:1 | ready | |
+| `/going-against-the-flow-tracing-the-travels-of-denis-julien/` | `/blog/going-against-the-flow-tracing-the-travels-of-denis-julien` | 1:1 | ready | |
+| `/a-long-distance-connection-on-the-green-river-josie-ben-morris/` | `/blog/a-long-distance-connection-on-the-green-river-josie-ben-morris` | 1:1 | ready | |
+| `/white-tailed-prairie-dogs-suicide-runners/` | `/blog/white-tailed-prairie-dogs-suicide-runners` | 1:1 | ready | |
+| `/giving-to-living-rivers-an-interview-with-john-weisheit/` | `/blog/giving-to-living-rivers-an-interview-with-john-weisheit` | 1:1 | ready | |
+| `/is-whitewater-rafting-scary-simple-ways-to-conquer-your-fears/` | `/blog/is-whitewater-rafting-scary-simple-ways-to-conquer-your-fears` | 1:1 | ready | |
+| `/recommended-reading-materials-for-white-water-rafting/` | `/blog/recommended-reading-materials-for-white-water-rafting` | 1:1 | ready | |
+| `/the-best-time-to-go-river-rafting/` | `/blog/the-best-time-to-go-river-rafting` | 1:1 | ready | |
+| `/steelhead-rainbow-trout-and-the-river/` | `/blog/steelhead-rainbow-trout-and-the-river` | 1:1 | ready | |
+| `/top-5-reasons-to-go-river-rafting-in-september/` | `/blog/top-5-reasons-to-go-river-rafting-in-september` | 1:1 | ready | |
+| `/lithium-mining-along-the-colorado-river/` | `/blog/lithium-mining-along-the-colorado-river` | 1:1 | ready | |
+| `/katie-woods-the-renaissance-woman-you-want-on-every-trip/` | `/blog/katie-woods-the-renaissance-woman-you-want-on-every-trip` | 1:1 | ready | |
+| `/how-to-stay-cool-on-your-summer-rafting-adventure/` | `/blog/how-to-stay-cool-on-your-summer-rafting-adventure` | 1:1 | ready | |
+| `/evil-weeds-and-post-apocalyptic-permaculture/` | `/blog/evil-weeds-and-post-apocalyptic-permaculture` | 1:1 | ready | |
+| `/10-epic-river-adventures-your-guide-to-the-best-whitewater-rafting-in-the-us/` | `/blog/10-epic-river-adventures-your-guide-to-the-best-whitewater-rafting-in-the-us` | 1:1 | ready | |
+| `/whered-the-salmon-river-get-its-name/` | `/blog/whered-the-salmon-river-get-its-name` | 1:1 | ready | |
+| `/whitewater-dories-rare-birds/` | `/blog/whitewater-dories-rare-birds` | 1:1 | ready | |
+| `/dont-bust-the-crust-what-is-cryptobiotic-soil-and-why-we-need-to-protect-it/` | `/blog/dont-bust-the-crust-what-is-cryptobiotic-soil-and-why-we-need-to-protect-it` | 1:1 | ready | |
+| `/five-romantic-river-activities-love/` | `/blog/five-romantic-river-activities-love` | 1:1 | ready | |
+| `/river-spirits/` | `/blog/river-spirits` | 1:1 | ready | |
+| `/hre-spotlight-belknap-river-guides/` | `/blog/hre-spotlight-belknap-river-guides` | 1:1 | ready | |
+| `/ownership-utah-riverbeds-explained-monty-python/` | `/blog/ownership-utah-riverbeds-explained-monty-python` | 1:1 | ready | |
+| `/understanding-san-juan-river-water-levels/` | `/blog/understanding-san-juan-river-water-levels` | 1:1 | ready | |
+| `/bachelor-bachelorette-bachelorx-trips-on-the-river/` | `/blog/bachelor-bachelorette-bachelorx-trips-on-the-river` | 1:1 | ready | |
+| `/dietary-accommodations-on-our-trips/` | `/blog/dietary-accommodations-on-our-trips` | 1:1 | ready | |
+
 ## Blog posts: catch-all
 
-Every post not listed above lands on the fallback page via the catch-all rule in [[redirects]]. The full list from the 2026-09-04 post sitemap is below so Holiday can mark the 20 to 30 posts they want migrated; each one they pick moves up into the table above with its new `/blog/<slug>`.
+Every post not listed above lands on the fallback page via the catch-all rule in [[redirects]]. The two lists below started as the full list from the 2026-09-04 post sitemap plus 19 posts found later. The 62 moved posts were taken out on 2026-12-09, which leaves the 61 posts marked Retire or Review in the sheet. A post that moves later gets a row in the table above and comes off these lists.
 
 <details>
 <summary>Posts covered by the catch-all (as of 2026-09-04)</summary>
@@ -288,26 +355,18 @@ Every post not listed above lands on the fallback page via the catch-all rule in
 - `/six-decades-of-river-rats-celebrate-dee-holladay/`
 - `/the-university-of-dee/`
 - `/summer-goals-forged-by-the-desert/`
-- `/whitewater-dories-rare-birds/`
 - `/be-like-roger-lets-theorize/`
 - `/whats-in-your-ammo-can-part-two/`
 - `/the-sound-of-silence-dinosaur-national-monument/`
 - `/the-magic-of-wild-and-scenic-rivers/`
-- `/dont-bust-the-crust-what-is-cryptobiotic-soil-and-why-we-need-to-protect-it/`
 - `/green-goes-the-running-of-rivers-in-utah/`
 - `/water-is-stronger-than-rock-erosion-in-the-american-west/`
-- `/katie-woods-the-renaissance-woman-you-want-on-every-trip/`
 - `/meet-suze-woolf-facilitator-for-the-womens-watercolor-workshop/`
-- `/critters-on-the-river/`
-- `/is-whitewater-rafting-scary-simple-ways-to-conquer-your-fears/`
 - `/if-i-only-knew-then-what-i-know-now-preparing-pro-tips-ii/`
-- `/top-10-health-benefits-of-white-water-rafting/`
 - `/river-sentinel-the-great-blue-heron/`
-- `/10-epic-river-adventures-your-guide-to-the-best-whitewater-rafting-in-the-us/`
 - `/swap-screen-time-for-stream-time-natures-cure-to-burnout/`
 - `/rapid-connections-how-rivers-bend-time/`
 - `/top-five-reasons-start-planning-river-rafting-vacation/`
-- `/river-trip-packing-checklist-for-painters-artists/`
 - `/river-workout-how-to-stay-active-on-your-holiday/`
 - `/natural-team-building-how-rivers-turn-strangers-into-crews/`
 - `/run-it-again-the-joy-of-re-running-rivers/`
@@ -319,72 +378,47 @@ Every post not listed above lands on the fallback page via the catch-all rule in
 - `/colorado-road-trip-ideas-before-or-after-your-holiday-river-trip/`
 - `/find-your-flow-and-tap-your-toes/`
 - `/the-gift-that-keeps-on-giving-new-year-new-you/`
-- `/pat-lynch-the-hermit-of-echo-park-and-the-yampa-river/`
-- `/the-role-of-bears-in-the-ecosystem/`
 - `/herm-hoops-the-life-of-a-legend/`
-- `/colorado-river-agriculture/`
-- `/hre-spotlight-belknap-river-guides/`
 - `/rhapsody-river-foam/`
 - `/an-interview-with-author-melissa-sevigny/`
 - `/hre-boat-names-rivers-of-the-colorado-plateau/`
-- `/idaho-river-rafting-the-story-behind-lantz-bar-in-the-salmon-river-canyon/`
-- `/going-against-the-flow-tracing-the-travels-of-denis-julien/`
 - `/water-rights-for-rivers/`
 - `/the-wisdom-of-a-river-rat/`
-- `/why-a-sarong-is-so-right-for-river-travel/`
-- `/collected-river-poems-by-gregory-hobbs/`
 - `/utah-desert-springtime-wildflowers-are-here/`
-- `/guide-tales-kim-crumbo-humble-legend/`
-- `/getting-to-know-the-flaming-gorge-dam/`
-- `/buzz-holmstrom-thing/`
-- `/colorful-river-characters-salmon-rivers-polly-bemis/`
 - `/returning-rapids-project-effects-from-a-dropping-lake-powell/`
-- `/recommended-reading-materials-for-white-water-rafting/`
-- `/five-romantic-river-activities-love/`
-- `/evil-weeds-and-post-apocalyptic-permaculture/`
-- `/what-do-river-guides-put-in-their-ammo-can/`
-- `/lithium-mining-along-the-colorado-river/`
-- `/river-spirits/`
-- `/giving-to-living-rivers-an-interview-with-john-weisheit/`
-- `/whered-the-salmon-river-get-its-name/`
-- `/last-mountain-man/`
 - `/5-reasons-to-go-late-season-whitewater-river-rafting/`
-- `/colorado-river-ghost-stories/`
-- `/how-to-stay-cool-on-your-summer-rafting-adventure/`
-- `/pockets-life-living-legacy-desert-potholes/`
-- `/top-5-reasons-to-go-river-rafting-in-september/`
-- `/william-ashley-pioneer-dinosaur-river-runner/`
-- `/the-best-time-to-go-river-rafting/`
-- `/flood-cycle-trees/`
-- `/costumes-on-the-river/`
-- `/river-rafting-solo/`
 - `/the-benefits-of-savoring/`
-- `/all-about-the-bano-or-how-do-you-go-to-the-bathroom-on-a-river-trip/`
 - `/saved-by-the-rodent-beavers-build-hope-for-the-west/`
-- `/a-long-distance-connection-on-the-green-river-josie-ben-morris/`
-- `/unwritten-histories-remarkable-life-josie-bassett/`
-- `/white-tailed-prairie-dogs-suicide-runners/`
-- `/the-story-behind-john-wesley-powells-boat-names/`
-- `/colorado-river-songs/`
-- `/foot-rot-avoid-it-at-all-costs/`
-- `/social-trails-how-they-form-and-why-they-are-harmful/`
 - `/clear-the-path-free-the-snake-the-fight-of-idahos-salmon/`
-- `/trees-desert-pinyon-vs-juniper/`
-- `/idaho-river-rafting-the-confluence-of-two-of-idahos-greatest-rivers/`
-- `/some-of-our-favorite-river-quotes/`
-- `/steelhead-rainbow-trout-and-the-river/`
-- `/wild-woman-whitewater-story-georgie-white/`
-- `/my-trip-down-the-zambezi-river/`
-- `/eddied-out-going-against-the-flow/`
-- `/a-little-natural-history-bighorn-sheep/`
-- `/connecting-rivers-and-mountains/`
-- `/seven-river-songs/`
-- `/top-10-adventure-influencers-to-follow-on-instagram/`
 - `/hope-dark-hope-behind-dam/`
-- `/ownership-utah-riverbeds-explained-monty-python/`
 - `/anatomy-of-a-drying-river/`
 - `/its-all-good-in-the-hoodie/`
-- `/susan-munroes-book-recommendations-the-weekly-worm/`
+
+</details>
+
+Nineteen more posts are published on the old site but were never in its post sitemap, so the list above misses them. Eighteen are marked `noindex` in WordPress, and `/canyonlands-national-park/` is indexable but left out of the sitemap. They fall through to the same catch-all rule. Found 2026-12-06 by comparing the WordPress post list (168 published posts) with this map.
+
+<details>
+<summary>Posts outside the sitemap, also covered by the catch-all (as of 2026-12-06)</summary>
+
+- `/a-conversation-with-john-weisheit/`
+- `/bureau-of-land-management-blm/`
+- `/canyonlands-national-park/`
+- `/conversations-music-and-the-nature-around-you/`
+- `/dinosaur-national-monument/`
+- `/elevating-the-music-with-ben-kreith/`
+- `/holiday-river-expeditions-x-open-roads/`
+- `/insiders-guide-to-mountain-biking-trips-in-the-maze-district/`
+- `/insiders-guide-to-rafting-the-colorado-river-through-westwater-canyon/`
+- `/insiders-guide-to-rafting-the-green-river-through-desolation-canyon/`
+- `/insiders-guide-to-whitewater-rafting-on-the-yampa-river/`
+- `/jazz-manouche-on-the-green-river/`
+- `/night-skies-and-tom-beckett/`
+- `/outside-for-all/`
+- `/photo-journal-the-pickpockets-music-trip-on-the-yampa-river/`
+- `/the-insiders-guide-to-rafting-the-green-river-through-lodore-canyon/`
+- `/the-venture-out-project-making-the-outdoors-a-sanctuary-for-all/`
+- `/the-why-behind-our-land-acknowledgements/`
 
 </details>
 
