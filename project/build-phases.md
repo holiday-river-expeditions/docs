@@ -29,7 +29,7 @@
 - [x] Trip detail page: full content from Sanity, photo gallery, pricing, CTA to book — _Done (2026-07-21)._
 - [x] River landing pages: per-river content and trip filtering — _Done (2026-07-21)._
 - [x] FAQ page: CMS-driven, categorized, accordion UI — _Done (2026-08-10). 16 seeded FAQs across 5 categories._
-- [x] Contact page: form + company info — _Done (2026-08-10). Form captures to Sanity (`contactSubmission`) pending an email/CRM provider decision._
+- [x] Contact page: form + company info — _Done (2026-08-10). Form captures to Sanity (`contactSubmission`) pending an email/CRM provider decision. The form was removed on 2026-12-17 (PR #131). Holiday takes contact by phone and email, as on bikeraft.com._
 - [x] Activity landing pages (/rafting, /biking): hero + trip grid — _Done (2026-08-10)._
 - [x] Policy page: Cancellation & Trip Insurance — _Done (2026-08-10) via the `page` builder._
 

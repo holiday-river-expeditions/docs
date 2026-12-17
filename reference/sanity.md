@@ -19,7 +19,7 @@ Defined in `.env.local` (gitignored), templated in `.env.example`:
 | ------------------------------- | ------------------- | ---------------------------------------------------------------- |
 | `NEXT_PUBLIC_SANITY_PROJECT_ID` | Yes (client bundle) | Identifies the Sanity project                                    |
 | `NEXT_PUBLIC_SANITY_DATASET`    | Yes (client bundle) | Dataset name (`production`)                                      |
-| `SANITY_API_TOKEN`              | No (server only)    | Write access token — generate at sanity.io/manage → API → Tokens |
+| `SANITY_API_TOKEN`              | No (server only)    | Local only, for the scripts in `scripts/`. The site reads Sanity without a token and writes nothing (since 2026-12-17), so it is not set in Vercel |
 
 Centralized in `src/sanity/env.ts` — all code imports from there, never reads `process.env` directly.
 
@@ -58,8 +58,6 @@ website/
 │   │       ├── page.ts
 │   │       ├── post.ts                    ← Blog post
 │   │       ├── homepage.ts                ← Singleton
-│   │       ├── contact-submission.ts      ← Written by /api/contact
-│   │       ├── newsletter-subscriber.ts   ← Written by /api/newsletter
 │   │       └── blocks/
 │   │           ├── hero-block.ts
 │   │           └── content-block.ts
@@ -91,8 +89,6 @@ website/
 | Post          | `post`           | title, slug, excerpt, mainImage, publishedAt, category, body (Portable Text + images)                                                                             | Blog post (added 2026-08-10). Categories: trip-prep, conservation, culture & history. No author reference. |
 | Homepage      | `homepage`       | hero, featuredTrips (refs), story block, rivers (refs), learnContent (cards)                                                                                     | Singleton — pinned in Studio structure                               |
 | Trip Finder   | `tripFinderSpec` | questions[] (tripFinderQuestion), minConfidentScore, resultsShown                                                                                                | Singleton (added 2026-09-04). The Find Your Trip wizard's questions, answers, dials, and tuning. Validated in `src/lib/trip-finder-spec.ts`; the in-code default is the fallback. See [[trip-finder]]. |
-| Contact Submission | `contactSubmission` | name, email, message, submittedAt                                                                                                                          | Written by `POST /api/contact`; triaged in Studio                    |
-| Newsletter Subscriber | `newsletterSubscriber` | email, subscribedAt                                                                                                                                 | Written by `POST /api/newsletter`; idempotent `_id` derived from email |
 
 ### Object types (content blocks)
 
@@ -132,7 +128,7 @@ Available queries:
 | `postBySlugQuery`    | `slug: string` | Single blog post                                          |
 | `homepageQuery`      | —              | Homepage singleton with dereferenced trips and rivers     |
 
-Contact submissions and newsletter subscribers have no read queries — they are write-only from the API routes and reviewed directly in Studio.
+The site stores no form entries. E-news signups go to Arctic's inquiry form, and the Contact page has no form (2026-12-17).
 
 ### Fetch helpers
 

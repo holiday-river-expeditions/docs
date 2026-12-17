@@ -23,7 +23,7 @@ Every page is **ISR with `revalidate = 60`**. The five dynamic routes (`/trips/[
 /blog/category/[category]   → One blog category: the listing's card grid with only that category's posts. The three categories are in `lib/blog-categories.ts` and must match the Category list on the Post schema (a test checks this)
 /blog/[slug]                → Blog post
 /faq                        → FAQ page (CMS-driven, accordion)
-/contact                    → Contact form + company info
+/contact                    → Phone numbers, email address and the three offices. No message form since 2026-12-17 (PR #131): bikeraft.com has none, and Holiday does not want messages saved in Sanity
 /book                       → "Book Your Trip": real-time availability across all trips (Arctic API), one card per trip (full-height photo panel, length tags, price and date count, details link). From lg up a long date list scrolls inside the card. Phones show the next 4 dates and link to the trip on its own (?trip=) for the rest. Filters for month, trip length and trip are URL params (?month=YYYY-MM, ?days=, ?trip=<slug>) in a sticky sidebar on desktop and a Filters disclosure below lg, with per-option counts and removable active-filter chips. The canonical target for the Book Now CTA and the footer's Trip Dates link
 /admin                      → Arms the per-browser demo-flags overlay, then redirects home (noindex)
 /[slug]                     → Generic CMS pages from the `page` builder
@@ -39,8 +39,6 @@ POST   /api/book                        → Add a departure to the Arctic cart (
 GET    /api/book/pricing/[triptypeid]   → Public pricing levels for the booking widget
 GET    /api/cart                        → List cart items
 DELETE /api/cart                        → Remove a cart item
-POST   /api/contact                     → Writes contactSubmission to Sanity
-POST   /api/newsletter                  → Writes newsletterSubscriber to Sanity
 POST   /api/revalidate                  → Sanity webhook, signature-verified, full-layout purge
 GET    /api/arctic-health               → Ops diagnostic, bearer-gated, 404s otherwise
 GET    /arctic-template                 → Hand-written HTML for Arctic's "Import Design" scrape
@@ -68,7 +66,7 @@ The trip page reads departures itself for the bar and the next-dates strip under
 
 **Find Your Trip is evergreen** (Oct 22), through a new `evergreen` variant in `Button.tsx`, so red reads as booking. That covers the floating pill, the hero button when its Studio link points at `/trip-finder`, and the Find Your Trip link in the trip bar. The floating pill hides below `lg` on pages with the trip bar, because its sheet carries Find Your Trip.
 
-Footer, four columns: Newsletter signup · Follow Us (Instagram/Facebook/YouTube, TikTok if set) · Resources (Trip Dates → `/book`, F.A.Q., Trip Insurance, Online Store → external Square site) · Find Us (Contact, address, phone).
+Footer, four columns: E-news signup (a button that links to Arctic's e-news inquiry form on the guest site, `eNewsSignupUrl()` in `lib/arctic/booking.ts`, since 2026-12-17. The site stores no addresses) · Follow Us (Instagram/Facebook/YouTube, TikTok if set) · Resources (Trip Dates → `/book`, F.A.Q., Trip Insurance, Online Store → external Square site) · Find Us (Contact, address, phone).
 
 ## Routes — Proposed, Not Built
 
@@ -174,8 +172,6 @@ The **hero video** is the default since 2026-11-06 (it was the `hero-video` flag
 - **Trip Finder** (`tripFinderSpec`, added 2026-09-04) — `questions[]` of `tripFinderQuestion` (kind, copy, image, weight, `onlyWhen`/`skipWhen` conditions, `options[]` of `tripFinderOption` with one kind-specific dial each), plus `minConfidentScore`, `resultsShown`, and `fallbackTrip` (the go-to trip that leads the results when the visitor has answered fewer than two questions — Gates of Lodore as of 2026-09-11; empty = call-us line only). Read through `src/lib/trip-finder-spec.ts`, which Zod-validates it and falls back to `DEFAULT_TRIP_FINDER_SPEC` in code. Seeded from that default by `scripts/seed-trip-finder-spec.mjs`. See [[trip-finder]]
 
 ### Form captures (written by API routes, triaged in Studio)
-- **Contact Submission** — name, email, message, submittedAt
-- **Newsletter Subscriber** — email, subscribedAt (idempotent `_id` from email)
 
 ### Object types (page-builder blocks)
 - **Hero Block** — heading, subheading, background image, CTA text/link

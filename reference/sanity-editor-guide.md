@@ -19,7 +19,7 @@ Two things in the Studio to ignore: the **Vision** tab (a developer query tool) 
 
 ## 2. Cheat sheet: what's what in our Studio
 
-The Studio sidebar is grouped. **Trips** sits at the top on its own. **Pages & Posts** and **Taxonomy** are folders you open. **Homepage** and **Site Settings** are pinned because there is exactly one of each, and **Form Submissions** holds the read-only inboxes.
+The Studio sidebar is grouped. **Trips** sits at the top on its own. **Pages & Posts** and **Taxonomy** are folders you open. **Homepage** and **Site Settings** are pinned because there is exactly one of each.
 
 | Type | What it controls |
 | --- | --- |
@@ -34,7 +34,6 @@ The Studio sidebar is grouped. **Trips** sits at the top on its own. **Pages & P
 | **FAQ** | Question-and-answer entries with a category and a sort order. Trips reference these on their pages. |
 | **Page** | Freeform pages like About and Trip Insurance, built from Hero and Content blocks. |
 | **Blog Post** | Blog entries with a title, category, main image, and body. A picture in the body has an Alt Text field and a Caption field. The caption shows under the picture. A Main Image 1440 pixels wide or more fills the banner at the top of the post. A smaller one shows at its own size beside the title, with no banner. |
-| **Contact Submission** and **Newsletter Subscriber** | Read-only inboxes. When someone uses the contact or newsletter form on the site, the entry lands here for you to read. You cannot edit these. |
 
 ### The Trip document
 
