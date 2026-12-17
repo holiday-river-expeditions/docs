@@ -52,9 +52,9 @@ The new site's `/rivers/<slug>` pages are **canyon sections** (Cataract, Desolat
 | `/utah-white-water-rafting/desolation-canyon/` | `/rivers/desolation` | 1:1 | ready | Only the bluegrass music trip is live under `/trips`. Switch to `/trips/desolation-canyon` when the standard trip ships. |
 | `/utah-white-water-rafting/fisher-towers-moab-river-rafting/` | `/trips/fisher-towers` | 1:1 | pending | No river or trip page yet. |
 | `/utah-white-water-rafting/westwater-canyon-rafting/` | `/trips/westwater-canyon` | 1:1 | ready | |
-| `/utah-white-water-rafting/san-juan-upper-canyon/` | `/trips/san-juan-river` | section | ready | Upper, Lower and Full are length options on one trip page (linked to all three Arctic trips 2026-10-11). |
-| `/utah-white-water-rafting/san-juan-lower-canyon/` | `/trips/san-juan-river` | section | ready | |
-| `/utah-white-water-rafting/san-juan-river/` | `/trips/san-juan-river` | 1:1 | ready | |
+| `/utah-white-water-rafting/san-juan-upper-canyon/` | `/trips/upper-san-juan-river-canyon` | 1:1 | ready | Upper, Lower and Full each have a trip page since 2026-12-17 (HRE-7). `/rivers/san-juan` compares the three. |
+| `/utah-white-water-rafting/san-juan-lower-canyon/` | `/trips/lower-san-juan-river-canyon` | 1:1 | ready | |
+| `/utah-white-water-rafting/san-juan-river/` | `/trips/full-san-juan-river-canyon` | 1:1 | ready | The old page sells the full canyon. |
 | `/green-river-rafting/labyrinth-canyon-rafting-trip/` | `/trips/labyrinth-canyon` | 1:1 | ready | Trip page published 2026-10-11. |
 | `/colorado-white-water-rafting/lodore-canyon/` | `/trips/gates-of-lodore` | 1:1 | ready | |
 
@@ -93,7 +93,7 @@ The new site's `/rivers/<slug>` pages are **canyon sections** (Cataract, Desolat
 | `/youth-group-rafting-trips/green-river-daily/` | `/specialty#youth-family` | section | decision | No day trips on the new site. |
 | `/youth-group-rafting-trips/colorado-river-daily/` | `/specialty#youth-family` | section | decision | Same. |
 | `/youth-group-rafting-trips/fisher-towers-moab-beginner-rafting/` | `/specialty#youth-family` | section | decision | Or `/trips/fisher-towers` once it exists. |
-| `/youth-group-rafting-trips/san-juan-river/` | `/trips/san-juan-river` | section | ready | |
+| `/youth-group-rafting-trips/san-juan-river/` | `/rivers/san-juan` | section | ready | |
 | `/youth-group-rafting-trips/desolation-canyon/` | `/rivers/desolation` | section | ready | |
 
 ## Stargazing
@@ -204,8 +204,8 @@ All eight depend on the open "Getting Here / Before You Go" decision (standalone
 | `/mountain-biking-and-whitewater-rafting-trip-combination-checklist/` | `/biking` | section | decision | |
 | `/green-river-utah-getting-here/` | `/contact` | section | decision | HQ addresses are on the contact page. |
 | `/green-river-utah-trips-before-you-go/` | `/faq` | section | decision | |
-| `/upper-san-juan-rafting-trips-getting-here/` | `/trips/san-juan-river` | section | decision | |
-| `/san-juan-rafting-trips-getting-here/` | `/trips/san-juan-river` | section | decision | |
+| `/upper-san-juan-rafting-trips-getting-here/` | `/trips/upper-san-juan-river-canyon` | section | decision | |
+| `/san-juan-rafting-trips-getting-here/` | `/rivers/san-juan` | section | decision | Covers the Lower and Full trips, which both meet in Blanding. |
 | `/vernal-utah-getting-here/` | `/contact` | section | decision | |
 | `/vernal-utah-before-you-go/` | `/faq` | section | decision | Already 404 on the old site (2026-09-04); rule is optional. |
 | `/vernal-utah-trips-before-you-go/` | `/faq` | section | decision | Live but not in the sitemap. The old SEO plan's open Vernal question. |
@@ -246,7 +246,7 @@ Posts whose subject has a clear home on the new site. Everything else falls thro
 | `/five-things-make-lodore-canyon-epic/` | `/trips/gates-of-lodore` | section | ready | |
 | `/hiking-guide-gates-of-lodore/` | `/trips/gates-of-lodore` | section | ready | |
 | `/photo-journal-colorado-river-through-westwater-canyon/` | `/trips/westwater-canyon` | section | ready | |
-| `/insiders-guide-to-floating-the-san-juan-river-in-utah/` | `/trips/san-juan-river` | section | ready | |
+| `/insiders-guide-to-floating-the-san-juan-river-in-utah/` | `/rivers/san-juan` | section | ready | |
 | `/who-wants-to-play-in-the-doll-house/` | `/rivers/maze` | section | ready | The Doll House is in the Maze district. |
 | `/insiders-guide-to-rafting-the-colorado-river-through-cataract-canyon/` | `/trips/cataract-canyon` | section | ready | Live but not in the sitemap (noindexed). Old SEO plan consolidation. |
 | `/insiders-guide-to-floating-on-the-green-river-through-labyrinth-canyon/` | `/trips/labyrinth-canyon` | section | ready | Live but not in the sitemap. |
@@ -271,7 +271,7 @@ Posts whose subject has a clear home on the new site. Everything else falls thro
 | `/things-to-do-around-green-river-utah/` | `/contact` | section | decision | Follows the Getting Here decision. |
 | `/green-river-utah-things-to-do-and-places-to-explore/` | `/contact` | section | decision | Same. |
 | `/vernal-utah-things-to-do-and-places-to-explore/` | `/contact` | section | decision | Same. |
-| `/bluff-and-blanding-utah-things-to-do-and-places-to-explore/` | `/trips/san-juan-river` | section | decision | Same. |
+| `/bluff-and-blanding-utah-things-to-do-and-places-to-explore/` | `/rivers/san-juan` | section | decision | Same. |
 | `/things-to-eat-drink-and-do-in-moab-utah/` | `/trips/westwater-canyon` | section | decision | Same. |
 
 ## Blog posts: moved to the new blog
